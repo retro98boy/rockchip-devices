@@ -54,7 +54,7 @@ Elo Backpack5 Value版，相对于[原版](https://www.elotouch.com/accessories-
 
 ![tablet-bottom](pictures/bottom.jpg)
 
-调试串口：
+调试串口，规格是MX1.25 5pin：
 
 ![debug-uart](pictures/debug-uart.jpg)
 
