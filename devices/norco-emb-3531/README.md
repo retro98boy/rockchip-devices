@@ -49,3 +49,7 @@
 该设备最大的亮点是带x4带宽的PCIe标准插槽。非常适合插入一张双2.5G网卡作为路由器。相对于USB网卡，PCIe网卡显然更稳定
 
 ![as-router](pictures/as-router.jpg)
+
+Mini PCIe引脚定义：
+
+![mini-pcie-pin](pictures/mini-pcie-pin.png)
