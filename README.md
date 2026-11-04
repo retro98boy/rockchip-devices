@@ -10,6 +10,10 @@
 
 [HRK MB99-V2](https://github.com/retro98boy/hrk-mb99-v2-linux)
 
+# RK3568
+
+[Zhuoce ZC-3568D](devices/zhuoce-zc-3568d/README.md)
+
 # RK3588S
 
 [Elo Backpack5 RK3588S](devices/elo-backpack5-rk3588s/README.md)
