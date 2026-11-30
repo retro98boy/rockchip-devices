@@ -10,6 +10,8 @@
 
 [HRK MB99-V2](https://github.com/retro98boy/hrk-mb99-v2-linux)
 
+[Quanshi GNETBox V2](devices/quanshi-gnetbox-v2/README.md)
+
 # RK3568
 
 [Zhuoce ZC-3568D](devices/zhuoce-zc-3568d/README.md)
